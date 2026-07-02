@@ -268,7 +268,7 @@
       startX    = e.clientX;
       startY    = e.clientY;
       origLeft  = parseFloat(card.style.left);
-      origTop   = parseFloat(card.style.top*2);
+      origTop   = parseFloat(card.style.top);
       card.style.userSelect = 'none';
       card.style.animation  = 'none';
       e.preventDefault();

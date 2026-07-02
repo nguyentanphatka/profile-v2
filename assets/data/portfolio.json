@@ -278,6 +278,14 @@
       "url": "https://gold.chomchom.net",
       "img": "assets/img/sites/gold.jpg",
       "tech": ["JavaScript", "Live API", "Google Fonts"]
+    },
+    {
+      "id": 5,
+      "name": "English Journal",
+      "tagline": "Learn English by topic — vocabulary, tenses & study-plan tracking (A2–B1)",
+      "url": "https://english.chomchom.net",
+      "img": "assets/img/sites/english.jpg",
+      "tech": ["JavaScript", "ES Modules", "SPA Router", "Design Tokens"]
     }
   ],
 
