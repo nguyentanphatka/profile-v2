@@ -1,0 +1,374 @@
+{
+  "_comment": "Single source of truth for portfolio UI data. Edit this file to update content.",
+
+  "home": {
+    "name": "Phat Nguyen",
+    "alias": "seeZ",
+    "role": "Senior .NET Backend Developer",
+    "roles": [
+      "Senior .NET Backend Developer",
+      "System Architecture & Microservices",
+      "Banking Domain Engineer",
+      "DevOps · Docker · Azure",
+      "LLM & AI Integrations",
+      "Open to Opportunities"
+    ],
+    "experience": "6.5 years",
+    "location": "Ho Chi Minh City",
+    "stack": ["C#", "ASP.NET", "React", "SQL", "PostgreSQL", "MongoDB", "Azure"],
+    "available": true,
+    "codeCardFilename": "developer.cs",
+    "photo": "assets/img/profile-phat-nguyen.jpg",
+    "photoMobile": "assets/img/profile-mobile-phat-nguyen.jpg",
+    "intro": "Senior .NET Backend Developer with 6.5+ years building web applications, APIs and microservices in C#, ASP.NET Core and Azure. I design clean, scalable architectures, own complex business logic end-to-end, and ship AI features — RAG chatbots and LLM integrations — into real products. Currently working in the banking domain at VIB.",
+    "seek": "Open to Senior .NET Backend / System Architecture roles — Banking · Fintech · Remote",
+    "proof": ["VIB", "iZOTA", "Stepmedia — Deloitte Levvia", "Global Vertical Innovations", "FPT Software"]
+  },
+
+  "aboutBio": [
+    "I'm Phat Nguyen Tan (seeZ), a Senior .NET Backend Developer in Ho Chi Minh City with 6.5+ years of experience — 5.5+ of them hands-on with C# and .NET. Today I build banking microservices at VIB, designing clean, scalable architectures and owning complex business logic from database to API.",
+    "My foundation is backend and system architecture: microservices, gRPC, event-driven messaging, Clean Architecture, DDD and CQRS, running on Azure and Docker. Recently I've been shipping AI into production — RAG chatbots, LLM/GenAI integrations and AI agent workflows — and I'm GitHub Copilot certified (GH-300).",
+    "I'm a fast learner who enjoys turning ambiguous requirements into reliable systems. Currently open to Senior .NET Backend and System Architecture roles in banking and fintech — feel free to reach out and let's talk."
+  ],
+
+  "personalInfo": [
+    {
+      "id": 11,
+      "data": [
+        { "id": 1, "type": "First Name", "value": "Phat" },
+        { "id": 2, "type": "Last Name", "value": "Nguyen Tan" },
+        { "id": 3, "type": "Age", "value": "29 Years" },
+        { "id": 4, "type": "Nationality", "value": "Viet Nam" },
+        { "id": 13, "type": "Hometown", "value": "Bình Định" },
+        { "id": 5, "type": "Freelance", "value": "Available" }
+      ]
+    },
+    {
+      "id": 12,
+      "data": [
+        { "id": 6, "type": "Address", "value": "Hiep Binh Chanh - Thu Duc - Ho Chi Minh City" },
+        { "id": 7, "type": "Phone", "value": "(+84) 869 164 648" },
+        { "id": 8, "type": "Email", "value": "nguyentanphatuit@gmail.com" },
+        { "id": 9, "type": "Skype", "value": "live:nguyentanphatuit" },
+        { "id": 10, "type": "Languages", "value": "Vietnamese, English" }
+      ]
+    }
+  ],
+
+  "stats": [
+    { "id": 1, "title": "Years of <span className=\"block\">.NET experience</span>", "value": "5.5" },
+    { "id": 2, "title": "Years of <span className=\"block\">working experience</span>", "value": "6.5" },
+    { "id": 3, "title": "Number of companies worked at", "value": "5" },
+    { "id": 4, "title": "Last role working<span className=\"block\">company</span>", "value": "VIB" }
+  ],
+
+  "techStack": [
+    { "id": 1, "title": "C#, ASP.NET, .NET framework, .NET core, EF core, MVC, WebApi", "value": "Backend" },
+    { "id": 2, "title": "HTML, CSS, JavaScript, ReactJS, Redux", "value": "Frontend" },
+    { "id": 3, "title": "MS SQL, MySQL, Postgres and MongoDB <span className=\"block\">(able to design and optimize database)</span>", "value": "Database" },
+    { "id": 4, "title": "Azure Cloud <span className=\"block\"></span>", "value": "Cloud" },
+    { "id": 5, "title": "Applied LLM & GenAI in production — RAG chatbot, Prompt Engineering, AI Agent & skill workflows, Semantic Kernel & OpenAI API, GitHub Copilot & Claude <span className=\"block\">(GH-300 certified · AI in banking domain)</span>", "value": "AI & LLM" },
+    { "id": 6, "title": "Software Development Methodology", "value": "Agile & Scrum" }
+  ],
+
+  "experience": [
+    {
+      "id": 1,
+      "date": "Aug 2025 - Now",
+      "title": "VIB",
+      "company": ".NET Developer",
+      "projectName": "Smartsales Application",
+      "desc": "Implements new features, unit tests, maintains and troubleshoots web applications. Comply with established coding quality standards. Work closely with the QA team to ensure project quality. Also build AI-powered internal solutions: RAG chatbot, LLM/GenAI integrations, and AI skill/prompt workflows for GitHub Copilot & Claude.",
+      "be": "C# .NET6, RabbitMQ, LLM & RAG Chatbot, Microservice, Rest API, Dapper, 3rd-party API Integration",
+      "fe": "None",
+      "db": "PostgreSQL, SQL Server, Oracle",
+      "clound": "Azure Cloud, Redis caching",
+      "color": "blue",
+      "points": [
+        "Built microservices with RabbitMQ on Azure Service Bus",
+        "Developed RAG chatbot & LLM/GenAI integrations for internal banking workflows",
+        "Authored AI skills, prompts & agent workflows for GitHub Copilot and Claude (GH-300 certified)",
+        "Integrated 3rd-party APIs into the Smartsales Application",
+        "Backend stack: C# .NET 6, Dapper, PostgreSQL, SQL Server, Oracle",
+        "Cloud: Azure Cloud, Redis Caching"
+      ]
+    },
+    {
+      "id": 2,
+      "date": "Aug 2024 - Aug 2025",
+      "title": "iZOTA",
+      "company": ".NET Developer",
+      "projectName": "iZOTA super application",
+      "desc": "Developed super-app backend with C# .NET 8 & Ocelot API Gateway. Implemented microservices using gRPC, EF Core, UoW / Repository patterns. Database: PostgreSQL; architecture: NLayer with DI.",
+      "be": "C# .NET8, Microservice, gRPC, Ocelot, Rest API, EF Core, NLayer apply in Microservice, Repository, Unit of Work (UoW), Dependency Injection(DI),...",
+      "fe": "None",
+      "db": "PostgreSQL",
+      "clound": "",
+      "color": "teal",
+      "points": [
+        "Developed super-app backend with C# .NET 8 & Ocelot API Gateway",
+        "Implemented microservices using gRPC, EF Core, UoW / Repository patterns",
+        "Database: PostgreSQL; architecture: NLayer with DI"
+      ]
+    },
+    {
+      "id": 3,
+      "date": "Mar 2024 - Jun 2024",
+      "title": "Freelancer",
+      "company": ".NET Developer",
+      "projectName": "Freelance .NET Web API",
+      "desc": "Freelance .NET Web API project: tailored solutions, estimate, break tasks and implement to customer requirements",
+      "be": "C# .NET8",
+      "fe": "",
+      "db": "MSSQL SERVER",
+      "clound": "",
+      "color": "purple",
+      "points": [
+        "Delivered freelance .NET 8 Web API project end-to-end",
+        "Handled requirement analysis, task breakdown and estimation",
+        "Database: MSSQL Server"
+      ]
+    },
+    {
+      "id": 4,
+      "date": "Oct 2022 - Dec 2023",
+      "title": "Stepmedia Software",
+      "company": ".NET Developer",
+      "projectName": "Levvia application of Deloitte",
+      "desc": "Implements new features, unit tests, maintains and troubleshoots web applications. Comply with established coding quality standards. Work closely with the QA team to ensure project quality.",
+      "be": "C# .NET Core, .NET Framework, Rest API, EF Core, NLayer apply in Microservice, Repository, Unit of Work (UoW), Dependency Injection(DI),...",
+      "fe": "HTML, JavaScript, ReactJS render UI",
+      "db": "MSSQL SERVER",
+      "clound": "Azure cloud, Azure Functions, Azure Web Job, Azure Service Bus, Redis caching",
+      "color": "sky",
+      "points": [
+        "Built & maintained features for Deloitte's Levvia application",
+        "Stack: C# .NET Core/Framework, EF Core, Microservice, UoW/Repository",
+        "Azure: Functions, Web Job, Service Bus, Redis; frontend: ReactJS"
+      ]
+    },
+    {
+      "id": 5,
+      "date": "Jun 2020 - Jun 2022",
+      "title": "Global Vertical Innovations, LLC",
+      "company": ".NET Developer",
+      "projectName": "RIVIR web-based application",
+      "desc": "Joined to develop an E-Commerce system: analysis, design infrastructure, break tasks, estimate and implement integrations.",
+      "be": ".NET Core, EF Core, Hangfire, Serilog, RestSharp, Identity Server4, Elasticsearch, Logstash, Kibana, NLayer, Mediator, Factory, Dependency Injection (DI), Dapper, EF Core",
+      "fe": "",
+      "db": "MSSQL SERVER, MongoDB",
+      "clound": "Google Cloud Platform",
+      "color": "orange",
+      "points": [
+        "Developed E-Commerce platform (RIVIR) from infra design to delivery",
+        "Stack: .NET Core, Identity Server 4, Elasticsearch/Kibana, Hangfire",
+        "Databases: MSSQL + MongoDB; Cloud: Google Cloud Platform"
+      ]
+    },
+    {
+      "id": 6,
+      "date": "Dec 2018 - Mar 2020",
+      "title": "FPT Software HCM",
+      "company": ".NET Developer",
+      "projectName": "M35 Web ERP",
+      "desc": "Programmed web applications for ERP project, wrote Web APIs, collaborated with UI designers, maintained and upgraded SQL procedures.",
+      "be": ".NET framework, MVC, 3-Tier, 3-Layer",
+      "fe": "Angular, HTML, CSS",
+      "db": "MSSQL SERVER, Oracle",
+      "clound": "",
+      "color": "red",
+      "points": [
+        "Built ERP web modules with ASP.NET MVC, 3-Tier architecture",
+        "Wrote & optimised SQL stored procedures (MSSQL, Oracle)",
+        "Frontend: Angular + HTML/CSS; collaborated with UI design team"
+      ]
+    }
+  ],
+
+  "education": [
+    {
+      "id": 3,
+      "date": "2025",
+      "title": "GITHUB COPILOT (GH-300)",
+      "unv": "GitHub Certified: Copilot",
+      "desc": "Official GitHub certification covering AI-assisted development with GitHub Copilot — prompt engineering, responsible AI usage, and Copilot administration."
+    },
+    {
+      "id": 1,
+      "date": "Jun 2018 - Oct 2018",
+      "title": "FPT SOFTWARE ACADEMY",
+      "unv": "Fresher .NET Degree",
+      "desc": "C135: FPT Software Academy is the largest internal IT training institute of FPT Software in Vietnam. Proudly serving as a solid career launching pad for 3,000 to 6,000 IT professionals, the academy provides comprehensive training and development opportunities to support their career growth."
+    },
+    {
+      "id": 2,
+      "date": "2015 - 2020",
+      "title": "UNIVERSITY OF INFORMATION TECHNOLOGY (UIT)",
+      "unv": "Software Engineering Degree",
+      "desc": "The University of Information Technology (UIT), part of Vietnam National University-Ho Chi Minh City (VNU-HCM), is a prestigious public university specializing in information and communication technology. Established on June 8, 2006, UIT is committed to delivering high-quality IT education and contributing significantly to the advancement of Vietnam's IT industry."
+    }
+  ],
+
+  "skills": [
+    { "id": 1, "name": "C#/ASP.NET", "value": "85" },
+    { "id": 2, "name": "html", "value": "50" },
+    { "id": 3, "name": "javascript", "value": "50" },
+    { "id": 4, "name": "css", "value": "50" },
+    { "id": 5, "name": "reactjs", "value": "65" },
+    { "id": 6, "name": "database & optimization", "value": "80" },
+    { "id": 7, "name": "Data Structures and Algorithms", "value": "80" },
+    { "id": 8, "name": "Quick Learner and Skilled Researcher", "value": "80" },
+    { "id": 9, "name": "Good communication teamwork", "value": "100" }
+  ],
+
+  "portfolio": [
+    {
+      "id": 1,
+      "title": "Blue-All rise",
+      "type": "youtube",
+      "src": "https://www.youtube.com/embed/RkWQDDv_qdg?si=rKYsGLqSZf-pa2Ek",
+      "img": "assets/img/projects/blue.jpg",
+      "project": "Website",
+      "client": "youtube",
+      "langages": "HTML, CSS, Javascript",
+      "previewLink": "www.youtube.com"
+    },
+    {
+      "id": 2,
+      "title": "Alexander Rybak - OAH",
+      "type": "youtube",
+      "src": "https://www.youtube.com/embed/o4sfh2u8cgU?si=9cYOkBr4mZiw2iUw",
+      "img": "assets/img/projects/alx.jpg",
+      "project": "Website",
+      "client": "youtube",
+      "langages": "HTML, CSS, Javascript",
+      "previewLink": "www.youtube.com"
+    }
+  ],
+
+  "sites": [
+    {
+      "id": 1,
+      "name": "Truyện Tranh Chôm Chôm",
+      "tagline": "Free online manga reader — search, categories & reading tracker",
+      "url": "https://truyentranh.chomchom.net",
+      "img": "assets/img/sites/truyentranh.jpg",
+      "tech": ["React", "Vite", "Tailwind CSS"]
+    },
+    {
+      "id": 2,
+      "name": "World Cup 2026",
+      "tagline": "Live match tracker, bracket & prediction game (48 teams · 104 matches)",
+      "url": "https://wc.chomchom.net",
+      "img": "assets/img/sites/wc.jpg",
+      "tech": ["JavaScript", "Tailwind CSS", "Chart.js", "Firebase"]
+    },
+    {
+      "id": 3,
+      "name": "Exam Quiz System",
+      "tagline": "Multi-certification practice quiz — GH-300, AZ-900, AWS, GCP… with practice & exam modes",
+      "url": "https://exam.chomchom.net",
+      "img": "assets/img/sites/exam.jpg",
+      "tech": ["JavaScript", "Tailwind CSS", "localStorage"]
+    },
+    {
+      "id": 4,
+      "name": "Giá Vàng VN",
+      "tagline": "Live Vietnam gold prices & FX rates from multiple sources",
+      "url": "https://gold.chomchom.net",
+      "img": "assets/img/sites/gold.jpg",
+      "tech": ["JavaScript", "Live API", "Google Fonts"]
+    }
+  ],
+
+  "socialLinks": [
+    { "id": 1, "icon": "fa fa-facebook", "link": "https://www.facebook.com/nguyentanphatuit/" },
+    { "id": 2, "icon": "fa fa-linkedin", "link": "https://www.linkedin.com/in/seeZ/" },
+    { "id": 3, "icon": "fa fa-github", "link": "https://github.com/nguyentanphataka" }
+  ],
+
+  "footer": {
+    "name": "Phat Nguyen Tan",
+    "tagline": "Senior .NET Backend Developer — Ho Chi Minh City",
+    "email": "nguyentanphatuit@gmail.com",
+    "phone": "(+84) 869 164 648",
+    "copyright": "2026 Phat Nguyen Tan. All rights reserved."
+  },
+
+  "hobbies": [
+    { "icon": "⚽", "label": "Football",  "desc": "Weekend 5-a-side & watching Premier League" },
+    { "icon": "🎮", "label": "Gaming",    "desc": "Strategy & open-world RPGs on PC" },
+    { "icon": "🥊", "label": "Boxing",    "desc": "Bag work & shadow boxing for fitness" }
+  ],
+
+  "homeTechStack": [
+    {
+      "color": "blue",
+      "label": "Backend",
+      "techs": [
+        { "name": ".NET 8",           "primary": true  },
+        { "name": "C#",               "primary": true  },
+        { "name": "ASP.NET Core",     "primary": true  },
+        { "name": "PostgreSQL",       "primary": true  },
+        { "name": "Web API",          "primary": false },
+        { "name": "Entity Framework", "primary": false },
+        { "name": "gRPC",             "primary": false },
+        { "name": "SignalR",          "primary": false },
+        { "name": "MediatR",          "primary": false },
+        { "name": "MS SQL",           "primary": false },
+        { "name": "MongoDB",          "primary": false }
+      ]
+    },
+    {
+      "color": "sky",
+      "label": "Architecture",
+      "techs": [
+        { "name": "Microservices",       "primary": true  },
+        { "name": "Clean Architecture",  "primary": true  },
+        { "name": "DDD",                 "primary": false },
+        { "name": "CQRS",                "primary": false },
+        { "name": "Event-Driven",        "primary": false },
+        { "name": "RabbitMQ",            "primary": false },
+        { "name": "UoW / Repository",    "primary": false }
+      ]
+    },
+    {
+      "color": "teal",
+      "label": "DevOps · Cloud",
+      "techs": [
+        { "name": "Docker",            "primary": true  },
+        { "name": "Azure",             "primary": true  },
+        { "name": "Azure Functions",   "primary": false },
+        { "name": "Azure Service Bus", "primary": false },
+        { "name": "CI/CD",             "primary": false },
+        { "name": "Redis",             "primary": false }
+      ]
+    },
+    {
+      "color": "purple",
+      "label": "AI · LLM",
+      "techs": [
+        { "name": "LLM Integration",    "primary": true  },
+        { "name": "RAG Chatbot",        "primary": true  },
+        { "name": "GenAI",              "primary": false },
+        { "name": "Prompt Engineering", "primary": false },
+        { "name": "GitHub Copilot",     "primary": false },
+        { "name": "Claude",             "primary": false },
+        { "name": "Semantic Kernel",    "primary": false },
+        { "name": "OpenAI API",         "primary": false }
+      ]
+    }
+  ],
+
+  "cv": {
+    "title": "Senior .NET Backend Developer",
+    "summary": "Senior .NET backend engineer with 6.5+ years of experience designing and shipping web systems, currently building banking microservices at VIB. Strong in system architecture (microservices, gRPC, event-driven messaging), complex business logic in the banking domain, cloud & DevOps on Azure with Docker, and building AI solutions — RAG chatbots, LLM/GenAI integrations and AI agent workflows. GitHub Copilot certified (GH-300).",
+    "highlights": [
+      "6.5+ years working experience — 5.5+ years hands-on .NET",
+      "Banking domain: microservices with RabbitMQ & Azure Service Bus at VIB",
+      "System architecture: Clean Architecture, DDD, CQRS, NLayer, UoW / Repository",
+      "DevOps & Cloud: Docker, Azure Functions, Azure Web Job, Redis, CI/CD",
+      "AI: RAG chatbot & LLM/GenAI integrations at VIB; author of AI skill/prompt/agent workflows for GitHub Copilot & Claude — GH-300 certified"
+    ]
+  }
+}
