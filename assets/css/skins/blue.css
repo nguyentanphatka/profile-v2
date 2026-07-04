@@ -1004,6 +1004,22 @@ span.opacity-80.font-Open-sans.uppercase {
     justify-content: flex-start;
     overflow-x: hidden;
   }
+  /* The hero column is taller than a phone screen. The template centres it
+     (align-items:center) inside a 100vh box (.h-screen), so the top (photo)
+     and bottom (tech stack + seek line + CTA) overflow off-screen and can't
+     be reached. Top-align that wrapper so the whole hero scrolls from the top.
+     Scope to .h-screen: other descendants also carry .flex.items-center
+     (e.g. the round "more about me" icon), and this padding must NOT hit them. */
+  #home .flex.items-center.h-screen {
+    align-items: flex-start !important;
+    padding-top: 92px !important;    /* clear the fixed hamburger + settings controls */
+    padding-bottom: 88px !important; /* breathing room at the end of the scroll */
+    box-sizing: border-box;
+  }
+  /* Keep the name/title clear of the top-right settings gear (x≈314) */
+  #home h1 {
+    padding-right: 60px;
+  }
   /* Constrain the direct flex item (from-lg:ml-100/3 from-lg:w-2/3) to parent width */
   #home .flex.items-center > div {
     min-width: 0 !important;
@@ -1014,6 +1030,32 @@ span.opacity-80.font-Open-sans.uppercase {
     width: 100%;
     max-width: 100% !important;
     min-width: 0 !important;
+  }
+}
+
+/* ═══════════════════════════════════════════════════════════════════
+   MOBILE OVERLAP / OVERFLOW FIXES (phones ≤767px)
+   - Badge is position:fixed and covers the footer/content on small
+     screens, so hide it on phones (the "open to work" signal still
+     shows in the seek line, About page and footer).
+   - Long contact URLs/emails must wrap, not push the page wider.
+   - Section intros must clear the fixed top-right settings gear.
+   ═══════════════════════════════════════════════════════════════════ */
+@media (max-width: 767px) {
+  .he-available-badge {
+    display: none !important;
+  }
+  /* Long URLs/emails wrap instead of overflowing the viewport (14px x-overflow) */
+  .he-contact-item {
+    overflow-wrap: anywhere;
+    word-break: break-word;
+  }
+  /* Intro/heading text clears the settings gear at the top-right */
+  #contact h3.text-fs-26 {
+    padding-right: 56px;
+  }
+  #portfolio p.text-center.font-semibold {
+    padding-right: 56px;
   }
 }
 
