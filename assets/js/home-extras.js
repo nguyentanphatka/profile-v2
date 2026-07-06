@@ -1282,12 +1282,12 @@
   }
 
   /* ═══════════════════════════════════════════════════
-     14. FOOTER — injected into all pages except #home
+     14. FOOTER — injected into every page (incl. #home)
          Contains: name, tagline, contact info, socials,
          copyright line
      ═══════════════════════════════════════════════════ */
   function initFooter() {
-    var pages = document.querySelectorAll('.page:not(#home)');
+    var pages = document.querySelectorAll('.page');
     if (!pages.length) return;
 
     var _jd  = jd();
@@ -1337,6 +1337,9 @@
       var old = page.querySelector('.he-footer');
       if (old) old.parentNode.removeChild(old);
 
+      /* Injected into EVERY page, including #home. On mobile the hero column
+         must keep flex-shrink:0 (see blue.css) so this footer sits BELOW the
+         full hero instead of overlapping it. */
       var footer = make('footer', 'he-footer', html);
       page.appendChild(footer);
     });

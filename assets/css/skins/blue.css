@@ -1004,17 +1004,42 @@ span.opacity-80.font-Open-sans.uppercase {
     justify-content: flex-start;
     overflow-x: hidden;
   }
-  /* The hero column is taller than a phone screen. The template centres it
-     (align-items:center) inside a 100vh box (.h-screen), so the top (photo)
-     and bottom (tech stack + seek line + CTA) overflow off-screen and can't
-     be reached. Top-align that wrapper so the whole hero scrolls from the top.
+  /* The round "more about me" arrow icon ALSO matches .flex.items-center above,
+     so the justify-content:flex-start clobbers its own .justify-center and the
+     glyph pins to the left of the circle. Restore centering on the icon only. */
+  #home #link-about .fa-arrow-right,
+  #home #link-about span[class*="fa-arrow-right"] {
+    justify-content: center !important;
+    align-items: center !important;
+  }
+  /* Make the home page itself the vertical scroll container so the tall hero
+     (photo → name → intro → tech stack → seek → CTA, ~1300px+) is fully
+     reachable on phones instead of being clipped inside a fixed-height box. */
+  #home.page {
+    overflow-y: auto !important;
+    -webkit-overflow-scrolling: touch;
+  }
+  /* The hero column is taller than a phone screen. The template locks it to a
+     100vh box (.h-screen) and centres it, so the top (photo) and bottom
+     (tech stack + seek line + CTA) overflow off-screen and can't be reached.
+     Let it grow to its natural height and flow into the page's scroll instead.
      Scope to .h-screen: other descendants also carry .flex.items-center
-     (e.g. the round "more about me" icon), and this padding must NOT hit them. */
+     (e.g. the round "more about me" icon), and this must NOT hit them. */
   #home .flex.items-center.h-screen {
+    height: auto !important;
+    min-height: 100% !important;
+    /* Keep full content height: as a flex sibling of the injected footer this
+       must NOT shrink, otherwise the hero collapses and the footer overlaps it. */
+    flex-shrink: 0 !important;
+    overflow: visible !important;
     align-items: flex-start !important;
     padding-top: 92px !important;    /* clear the fixed hamburger + settings controls */
-    padding-bottom: 88px !important; /* breathing room at the end of the scroll */
+    padding-bottom: 56px !important; /* breathing room before the footer */
     box-sizing: border-box;
+  }
+  /* Footer sits at the bottom of the scroll; never let it be squeezed either. */
+  #home > .he-footer {
+    flex-shrink: 0 !important;
   }
   /* Keep the name/title clear of the top-right settings gear (x≈314) */
   #home h1 {
@@ -1333,19 +1358,30 @@ span.opacity-80.font-Open-sans.uppercase {
     box-sizing: border-box;
   }
 
-  /* ── "More about me" button — full-width, icon contained ── */
+  /* ── "More about me" button — full-width, icon circle contained ── */
   #link-about {
-    display: block !important;
+    display: flex !important;
+    align-items: center !important;
     width: 100% !important;
+    min-height: 60px !important;   /* tall enough to hold the round icon */
     box-sizing: border-box !important;
+    padding: 0 68px 0 28px !important;
     text-align: left;
     overflow: hidden !important;
     -webkit-mask-image: -webkit-radial-gradient(white, black);
   }
-  /* Keep icon circle flush inside right edge (not -1px outside) on mobile */
+  /* Shrink + vertically centre the circular arrow so it sits neatly INSIDE
+     the pill instead of bulging past its top/bottom/right edges. */
   #link-about .fa-arrow-right,
   #link-about span[class*="fa-arrow-right"] {
-    right: 0 !important;
+    width: 46px !important;
+    height: 46px !important;
+    right: 7px !important;
+    left: auto !important;
+    top: 50% !important;
+    bottom: auto !important;
+    transform: translateY(-50%) !important;
+    font-size: 16px !important;
   }
 }
 
