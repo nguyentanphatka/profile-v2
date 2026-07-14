@@ -1166,11 +1166,26 @@
       '<span class="relative z-20 text-white">view cv</span>' +
       '<span class="absolute -right-px bottom-0 w-55 h-55 flex items-center justify-center rounded-full text-white text-fs-19 fa fa-file-text-o bg-accent"></span>';
 
+    /* "PM CV" — the Project Manager variant of the online CV */
+    var cvPmLink = make('a',
+      'he-view-cv he-btn-ghost button group cursor-pointer overflow-hidden inline-block leading-lh-1.4 rounded-30 ' +
+      'text-ellipsis text-center align-middle select-none transition-all duration-250 ease-in-out uppercase ' +
+      'no-underline relative z-10 py-16 pr-70 pl-35 text-fs-15 font-semibold text-white bg-transparent outline-0 ' +
+      'before:absolute before:-z-10 before:left-0 before:right-0 before:top-0 before:bottom-0 ' +
+      'before:translate-x-full hover:before:translate-x-0 before:transition before:duration-300 before:ease-out');
+    cvPmLink.setAttribute('href', 'cv.html?role=pm');
+    cvPmLink.setAttribute('target', '_blank');
+    cvPmLink.setAttribute('rel', 'noopener');
+    cvPmLink.innerHTML =
+      '<span class="relative z-20 text-white">pm cv</span>' +
+      '<span class="absolute -right-px bottom-0 w-55 h-55 flex items-center justify-center rounded-full text-white text-fs-19 fa fa-briefcase bg-accent"></span>';
+
     /* Wrap all action buttons in a flex row so they share one baseline */
     var row = make('div', 'he-btn-row');
     cvBtn.parentNode.insertBefore(row, cvBtn);
     row.appendChild(cvBtn);
     row.appendChild(cvLink);
+    row.appendChild(cvPmLink);
     row.appendChild(btn);
   }
 

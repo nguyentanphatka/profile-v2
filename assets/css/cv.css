@@ -218,6 +218,9 @@ html, body {
   bottom: 24px;
   right: 24px;
   display: flex;
+  flex-wrap: wrap;
+  justify-content: flex-end;
+  max-width: calc(100% - 48px);
   gap: 10px;
 }
 .cv-action {

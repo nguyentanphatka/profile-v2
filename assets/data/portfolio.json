@@ -111,7 +111,8 @@
         "Implemented microservices using gRPC, EF Core, UoW / Repository patterns",
         "Used Redis for caching, Pub/Sub messaging and distributed lock to coordinate concurrent operations across services",
         "Optimized PostgreSQL: indexing, query tuning and transaction handling",
-        "Containerized and deployed microservices on Docker & Kubernetes"
+        "Containerized and deployed microservices on Docker & Kubernetes",
+        "Integrated 3rd-party services & APIs into the super-app; aligned business & technical integration requirements with partners"
       ]
     },
     {
@@ -396,5 +397,271 @@
       "DevOps & Cloud: Docker, Kubernetes, Azure Functions, Azure Web Job, CI/CD",
       "AI: RAG chatbot & LLM/GenAI integrations in production — GH-300 certified"
     ]
+  },
+
+  "cvPm": {
+    "title": "Associate Project Manager · Scrum Master",
+    "summary": "Certified Scrum Master (PSM I; PSM II in progress) and Senior .NET engineer with 6.5+ years in software delivery, now transitioning into project management. Led a cross-functional team of 10 to deliver a super-app platform end-to-end, and shaped complex business flows across banking, ERP and e-commerce/retail domains. Strong at turning ambiguous requirements into clear scope, running Agile ceremonies, coordinating BA/QA/dev teams, and driving delivery on schedule. Combines hands-on technical depth with people leadership — ready to own delivery as an entry-level / associate project manager.",
+    "objective": "I've spent several years in IT — building software, leading teams, and delivering across multiple business domains. I'm now eager to step into project management, where I can pair my technical depth with people leadership. I'll bring full commitment and a willingness to learn, and I'd truly welcome the opportunity to grow as a project manager and add value to your team.",
+    "highlights": [
+      "Led a cross-functional team of 10 at iZOTA — sprint planning, task breakdown, delivery & mentoring",
+      "Certified Scrum Master — PSM I (Scrum.org); PSM II in progress; CAPM (PMI) planned",
+      "6.5+ years across banking (VIB), ERP (FPT) and e-commerce/retail (RIVIR) — deep business-flow understanding",
+      "Owns the full delivery cycle: requirement analysis, estimation, planning, risk & stakeholder reporting",
+      "Bridges business & engineering — fluent with dev teams thanks to a strong .NET / architecture background"
+    ],
+    "competencies": [
+      {
+        "label": "Delivery",
+        "items": ["Agile / Scrum", "Kanban", "Waterfall / Hybrid", "Sprint Planning", "Backlog Management", "WBS", "Roadmap / Timeline", "Estimation", "Risk & Issue Management"]
+      },
+      {
+        "label": "Leadership",
+        "items": ["Team Lead (10)", "Mentoring", "Cross-functional Coordination", "Resource / Capacity Planning", "Ownership"]
+      },
+      {
+        "label": "Stakeholder & BA",
+        "items": ["Requirement Analysis", "User Stories & Acceptance Criteria", "Business-Flow Mapping (BPMN)", "BA / QA Collaboration", "Reporting"]
+      },
+      {
+        "label": "Tracking & Reporting",
+        "items": ["Burndown / Burnup Chart", "Velocity Chart", "Cumulative Flow (CFD)", "Gantt Chart", "Sprint / Release Report", "Dashboards"]
+      },
+      {
+        "label": "Domain",
+        "items": ["Banking / Fintech", "ERP", "E-commerce / Retail"]
+      },
+      {
+        "label": "Tools",
+        "items": ["Jira", "Confluence", "Azure DevOps", "MS Project", "Power BI", "Excel", "PowerPoint", "Miro / Draw.io", "Git"]
+      },
+      {
+        "label": "Technical",
+        "items": [".NET / C#", "Microservices", "SQL", "System Architecture"]
+      }
+    ],
+    "softSkills": ["Communication", "Leadership", "Problem-Solving", "Stakeholder Management", "Time Management", "Adaptability", "Teamwork"],
+    "experience": [
+      {
+        "title": "VIB",
+        "date": "Aug 2025 - Now",
+        "role": "Software Engineer · Banking (Smartsales)",
+        "points": [
+          "Deliver features within Agile squads; coordinate with QA & BA to meet quality gates and release timelines",
+          "Contribute to banking business-flow design and 3rd-party system integrations",
+          "Built an internal AI/RAG chatbot to speed up the team's delivery workflow",
+          "Researched AI to support the team's work processes — GitHub Copilot & Claude"
+        ]
+      },
+      {
+        "title": "iZOTA",
+        "date": "Aug 2024 - Aug 2025",
+        "role": "Team Lead · iZOTA super-app platform",
+        "points": [
+          "Led a team of 10 across a microservices super-app — ran sprint planning, task breakdown & code review",
+          "Coordinated cross-functional delivery, removed blockers and mentored engineers",
+          "Owned module scope end-to-end from requirements through release",
+          "Worked with 3rd-party partners — discussed and analysed business & technical integration requirements"
+        ]
+      },
+      {
+        "title": "Freelancer",
+        "date": "Mar 2024 - Jun 2024",
+        "role": "Independent Developer · Client projects",
+        "points": [
+          "Managed client projects end-to-end — scoping, estimation, task breakdown, delivery & client communication",
+          "Single point of contact for requirements, progress reporting and acceptance"
+        ]
+      },
+      {
+        "title": "Stepmedia Software",
+        "date": "Oct 2022 - Dec 2023",
+        "role": "Software Engineer · Deloitte Levvia",
+        "points": [
+          "Delivered features to Deloitte's quality standards within a distributed delivery team",
+          "Worked closely with QA to ensure release quality and coordinated across time zones"
+        ]
+      },
+      {
+        "title": "Global Vertical Innovations, LLC",
+        "date": "Jun 2020 - Jun 2022",
+        "role": "Software Engineer · RIVIR e-commerce / retail platform",
+        "points": [
+          "Contributed from infrastructure design to delivery on an e-commerce / retail platform",
+          "Analysed requirements and mapped catalog, order and payment flows"
+        ]
+      },
+      {
+        "title": "FPT Software HCM",
+        "date": "Dec 2018 - Mar 2020",
+        "role": "Software Engineer · M35 Web ERP",
+        "points": [
+          "Built ERP modules including inventory & order processing",
+          "Collaborated with UI/design and business stakeholders on requirements"
+        ]
+      }
+    ],
+    "certs": [
+      { "date": "2018", "title": "Professional Scrum Master I (PSM I)", "unv": "Scrum.org" },
+      { "date": "In progress", "title": "Professional Scrum Master II (PSM II)", "unv": "Scrum.org" },
+      { "date": "Planned", "title": "Certified Associate in Project Management (CAPM)", "unv": "PMI" },
+      { "date": "2025", "title": "GitHub Copilot (GH-300)", "unv": "GitHub" }
+    ],
+    "education": [
+      { "date": "2015 - 2020", "title": "University of Information Technology (UIT)", "unv": "Software Engineering Degree" },
+      { "date": "Jun 2018 - Oct 2018", "title": "FPT Software Academy", "unv": "Fresher .NET Degree" }
+    ],
+    "languages": "Vietnamese (native), English (Intermediate)"
+  },
+
+  "i18n": {
+    "vi": {
+      "cv": {
+        "title": "Kỹ sư Backend .NET · Senior",
+        "summary": "Kỹ sư backend .NET với hơn 6.5 năm kinh nghiệm thiết kế và phát triển REST API, microservices và hệ thống phân tán bằng C#, ASP.NET Core và .NET (6/8). Vững OOP, SOLID, Design Patterns và Clean Architecture (DDD, CQRS, NLayer, UoW / Repository); dày dạn về transaction management, concurrency control, chiến lược caching và xử lý lỗi. Thành thạo PostgreSQL & SQL Server (thiết kế schema, indexing, tối ưu query), MongoDB và Redis (caching, Pub/Sub, distributed lock); event-driven messaging với RabbitMQ & Azure Service Bus. Có kinh nghiệm ở nhiều lĩnh vực: banking (VIB), ERP (FPT) và e-commerce/retail (RIVIR), vận hành trên Docker, Kubernetes và Azure. Có chứng chỉ GitHub Copilot (GH-300).",
+        "highlights": [
+          "Hơn 6.5 năm .NET / C# — REST API, microservices & hệ thống phân tán trên nền OOP, SOLID, Design Patterns & Clean Architecture (DDD, CQRS)",
+          "Chiều sâu backend: transaction management, concurrency control, chiến lược caching & xử lý lỗi chắc chắn",
+          "Cơ sở dữ liệu: PostgreSQL & SQL Server (thiết kế schema, indexing, tối ưu query), MongoDB",
+          "Redis: caching, Pub/Sub & distributed lock; event-driven messaging với RabbitMQ & Azure Service Bus",
+          "Lĩnh vực: banking (VIB), ERP (FPT) và e-commerce/retail (RIVIR) — phù hợp hệ thống retail / POS, inventory & order",
+          "DevOps & Cloud: Docker, Kubernetes, Azure Functions, Azure Web Job, CI/CD",
+          "AI: RAG chatbot & tích hợp LLM/GenAI trên production — có chứng chỉ GH-300"
+        ]
+      },
+      "homeTechStack": ["Backend", "Kiến trúc", "DevOps · Cloud", "AI · LLM"],
+      "experience": [
+        {
+          "desc": "Phát triển tính năng mới, viết unit test, bảo trì và xử lý sự cố ứng dụng web. Tuân thủ chuẩn chất lượng code. Phối hợp chặt chẽ với đội QA để đảm bảo chất lượng dự án. Đồng thời xây dựng giải pháp nội bộ ứng dụng AI: RAG chatbot, tích hợp LLM/GenAI và AI skill/prompt workflow cho GitHub Copilot & Claude.",
+          "points": [
+            "Xây dựng microservices với RabbitMQ trên Azure Service Bus",
+            "Phát triển RAG chatbot & tích hợp LLM/GenAI cho các luồng nghiệp vụ ngân hàng nội bộ",
+            "Xây dựng AI skill, prompt & agent workflow cho GitHub Copilot và Claude (có chứng chỉ GH-300)",
+            "Tích hợp API bên thứ ba vào ứng dụng Smartsales",
+            "Triển khai & vận hành microservices trên Kubernetes với Helm chart qua nhiều môi trường Azure (dev/staging/prod)",
+            "Backend: C# .NET 6, Dapper, PostgreSQL, SQL Server, Oracle",
+            "Cloud: Azure Cloud, Redis caching, Kubernetes + Helm"
+          ]
+        },
+        {
+          "desc": "Phát triển backend super-app bằng C# .NET 8 & Ocelot API Gateway trên kiến trúc microservices phân tán. Xây dựng microservices dùng gRPC, EF Core, mô hình UoW / Repository. CSDL: PostgreSQL; kiến trúc: NLayer với DI. Dùng Redis cho caching, Pub/Sub và distributed lock để điều phối các thao tác đồng thời giữa các service; đóng gói và triển khai trên Docker & Kubernetes.",
+          "points": [
+            "Phát triển backend super-app bằng C# .NET 8 & Ocelot API Gateway trên kiến trúc microservices phân tán",
+            "Xây dựng microservices dùng gRPC, EF Core, mô hình UoW / Repository",
+            "Dùng Redis cho caching, Pub/Sub và distributed lock để điều phối thao tác đồng thời giữa các service",
+            "Tối ưu PostgreSQL: indexing, tinh chỉnh query và xử lý transaction",
+            "Đóng gói và triển khai microservices trên Docker & Kubernetes",
+            "Tích hợp dịch vụ & API bên thứ ba vào super-app; thống nhất yêu cầu nghiệp vụ & kỹ thuật tích hợp cùng đối tác"
+          ]
+        },
+        {
+          "desc": "Dự án .NET 8 Web API freelance: giải pháp theo yêu cầu, ước lượng, phân rã công việc và triển khai theo nhu cầu khách hàng — xây dựng trên Clean Architecture với CQRS & MediatR.",
+          "points": [
+            "Hoàn thành dự án .NET 8 Web API freelance từ đầu đến cuối",
+            "Xây dựng theo Clean Architecture, CQRS & MediatR; truy cập dữ liệu qua Entity Framework",
+            "CSDL: MSSQL Server, PostgreSQL & MongoDB",
+            "Phân tích yêu cầu, phân rã công việc và ước lượng",
+            "Triển khai với Docker & Docker Swarm; phục vụ qua Cloudflare với R2 object storage"
+          ]
+        },
+        {
+          "desc": "Phát triển tính năng mới, viết unit test, bảo trì và xử lý sự cố ứng dụng web. Tuân thủ chuẩn chất lượng code. Phối hợp chặt chẽ với đội QA để đảm bảo chất lượng dự án.",
+          "points": [
+            "Xây dựng & bảo trì tính năng cho ứng dụng Levvia của Deloitte",
+            "Stack: C# .NET Core/Framework, EF Core, Microservice, UoW/Repository",
+            "Azure: Functions, Web Job, Service Bus, Redis; frontend: ReactJS"
+          ]
+        },
+        {
+          "desc": "Tham gia phát triển nền tảng E-Commerce / retail: phân tích, thiết kế hạ tầng, phân rã công việc, ước lượng và tích hợp hệ thống — bao gồm luồng catalog, đơn hàng và thanh toán.",
+          "points": [
+            "Phát triển nền tảng E-Commerce / retail (RIVIR) trọn vẹn — từ thiết kế hạ tầng đến bàn giao",
+            "Tập trung logging & tìm kiếm với ELK stack (Elasticsearch, Logstash, Kibana)",
+            "Stack: .NET Core, Identity Server 4, Hangfire, Serilog; CSDL: MSSQL + MongoDB; Cloud: GCP"
+          ]
+        },
+        {
+          "desc": "Lập trình ứng dụng web cho dự án ERP — bao gồm module quản lý kho & xử lý đơn hàng — viết Web API, phối hợp với UI designer, bảo trì và nâng cấp SQL procedure.",
+          "points": [
+            "Xây dựng các module web ERP — gồm quản lý kho & xử lý đơn hàng — với ASP.NET MVC, kiến trúc 3-Tier",
+            "Viết & tối ưu SQL stored procedure (MSSQL, Oracle)",
+            "Frontend: Angular + HTML/CSS; phối hợp với đội thiết kế UI"
+          ]
+        }
+      ],
+      "education": [
+        { "unv": "Chứng chỉ GitHub: Copilot" },
+        { "unv": "Chương trình Fresher .NET" },
+        { "unv": "Chứng chỉ Scrum.org: Scrum Master" },
+        { "unv": "Kỹ sư Công nghệ Phần mềm" }
+      ],
+      "cvPm": {
+        "title": "Chuyên viên Quản lý Dự án (Associate) · Scrum Master",
+        "summary": "Scrum Master có chứng chỉ (PSM I; đang học PSM II) và kỹ sư .NET Senior với hơn 6.5 năm kinh nghiệm phát triển phần mềm, hiện đang chuyển hướng sang quản lý dự án. Từng dẫn dắt một đội liên chức năng 10 người bàn giao nền tảng super-app trọn vẹn, và định hình các luồng nghiệp vụ phức tạp ở lĩnh vực banking, ERP và e-commerce/retail. Mạnh về việc biến yêu cầu mơ hồ thành phạm vi rõ ràng, điều hành các nghi thức Agile, phối hợp đội BA/QA/dev và thúc đẩy bàn giao đúng tiến độ. Kết hợp chiều sâu kỹ thuật với năng lực lãnh đạo con người — sẵn sàng đảm nhận vai trò quản lý dự án ở mức entry-level / associate.",
+        "objective": "Tôi đã có nhiều năm làm việc trong lĩnh vực CNTT — phát triển phần mềm, dẫn dắt đội nhóm và triển khai dự án trên nhiều domain khác nhau. Tôi mong muốn được chuyển hướng sang vai trò Project Manager, nơi có thể kết hợp nền tảng kỹ thuật với khả năng lãnh đạo con người. Tôi cam kết nỗ lực hết mình, luôn sẵn sàng học hỏi và rất mong nhận được cơ hội để phát triển trong vai trò PM, đóng góp giá trị cho đội ngũ.",
+        "highlights": [
+          "Dẫn dắt đội liên chức năng 10 người tại iZOTA — lập kế hoạch sprint, phân rã công việc, bàn giao & mentoring",
+          "Scrum Master có chứng chỉ — PSM I (Scrum.org); đang học PSM II; dự kiến thi CAPM (PMI)",
+          "Hơn 6.5 năm ở các lĩnh vực banking (VIB), ERP (FPT) và e-commerce/retail (RIVIR) — hiểu sâu luồng nghiệp vụ",
+          "Làm chủ toàn bộ chu trình bàn giao: phân tích yêu cầu, ước lượng, lập kế hoạch, quản lý rủi ro & báo cáo bên liên quan",
+          "Cầu nối giữa nghiệp vụ & kỹ thuật — giao tiếp trôi chảy với đội dev nhờ nền tảng .NET / kiến trúc vững"
+        ],
+        "competencyLabels": ["Triển khai", "Lãnh đạo", "Bên liên quan & BA", "Theo dõi & Báo cáo", "Lĩnh vực", "Công cụ", "Kỹ thuật"],
+        "softSkills": ["Giao tiếp", "Lãnh đạo", "Giải quyết vấn đề", "Quản lý bên liên quan", "Quản lý thời gian", "Khả năng thích nghi", "Làm việc nhóm"],
+        "experience": [
+          {
+            "role": "Kỹ sư Phần mềm · Banking (Smartsales)",
+            "points": [
+              "Bàn giao tính năng trong các squad Agile; phối hợp với QA & BA để đạt quality gate và đúng tiến độ release",
+              "Đóng góp thiết kế luồng nghiệp vụ ngân hàng và tích hợp hệ thống bên thứ ba",
+              "Xây dựng chatbot AI/RAG nội bộ giúp tăng tốc luồng bàn giao của đội",
+              "Nghiên cứu AI hỗ trợ quy trình làm việc cho team — GitHub Copilot & Claude"
+            ]
+          },
+          {
+            "role": "Team Lead · Nền tảng super-app iZOTA",
+            "points": [
+              "Dẫn dắt đội 10 người trên super-app microservices — điều hành lập kế hoạch sprint, phân rã công việc & code review",
+              "Điều phối bàn giao liên chức năng, tháo gỡ vướng mắc và mentoring các kỹ sư",
+              "Chịu trách nhiệm toàn bộ module — từ khâu yêu cầu đến lúc release",
+              "Làm việc với đối tác bên thứ ba — bàn luận và phân tích yêu cầu nghiệp vụ & kỹ thuật tích hợp"
+            ]
+          },
+          {
+            "role": "Lập trình viên độc lập · Dự án khách hàng",
+            "points": [
+              "Quản lý dự án khách hàng trọn vẹn — xác định phạm vi, ước lượng, phân rã công việc, bàn giao & giao tiếp khách hàng",
+              "Đầu mối duy nhất cho yêu cầu, báo cáo tiến độ và nghiệm thu"
+            ]
+          },
+          {
+            "role": "Kỹ sư Phần mềm · Deloitte Levvia",
+            "points": [
+              "Bàn giao tính năng đạt chuẩn chất lượng của Deloitte trong đội phát triển phân tán",
+              "Phối hợp chặt với QA để đảm bảo chất lượng release và làm việc xuyên múi giờ"
+            ]
+          },
+          {
+            "role": "Kỹ sư Phần mềm · Nền tảng e-commerce / retail RIVIR",
+            "points": [
+              "Đóng góp từ thiết kế hạ tầng đến bàn giao trên nền tảng e-commerce / retail",
+              "Phân tích yêu cầu và mô hình hóa luồng catalog, đơn hàng và thanh toán"
+            ]
+          },
+          {
+            "role": "Kỹ sư Phần mềm · M35 Web ERP",
+            "points": [
+              "Xây dựng các module ERP gồm quản lý kho & xử lý đơn hàng",
+              "Phối hợp với đội UI/thiết kế và các bên nghiệp vụ về yêu cầu"
+            ]
+          }
+        ],
+        "education": [
+          { "unv": "Kỹ sư Công nghệ Phần mềm" },
+          { "unv": "Chương trình Fresher .NET" }
+        ],
+        "languages": "Tiếng Việt (bản ngữ), Tiếng Anh (Trung cấp)"
+      }
+    }
   }
 }
