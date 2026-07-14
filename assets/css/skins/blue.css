@@ -1059,6 +1059,57 @@ span.opacity-80.font-Open-sans.uppercase {
 }
 
 /* ═══════════════════════════════════════════════════════════════════
+   DESKTOP HOME — hero/footer overlap fix (≥1024px)
+   Same problem the mobile block solves, but on desktop: the template
+   locks the hero to a fixed 100vh box (.h-screen) and centres it
+   (items-center). When the hero content (photo → name → typewriter →
+   intro → tech-stack → seek line → "more about me" CTA) is taller than
+   the viewport, it overflows the fixed box while the injected .he-footer
+   is positioned at the 100vh mark — so the bottom CTA visually overlaps
+   the footer. Let the hero grow to its natural height instead; the page
+   already scrolls (.page--current { overflow:auto }), so the footer then
+   stacks cleanly BELOW the content.
+   ═══════════════════════════════════════════════════════════════════ */
+@media (min-width: 1024px) {
+  #home .flex.items-center.h-screen {
+    /* Grow with content, but keep ≥1 viewport so short content still
+       fills the screen and stays vertically centred (design intent). */
+    height: auto !important;
+    min-height: 100% !important;
+    /* As a flex sibling of the footer, never let it be squeezed —
+       otherwise the hero collapses and the footer overlaps it again. */
+    flex-shrink: 0 !important;
+    /* Breathing room so the "more about me" CTA never touches the footer. */
+    padding-bottom: 36px !important;
+    box-sizing: border-box;
+  }
+  /* Footer sits at the bottom of the scroll; never compressed, and kept
+     visually separated from the hero content above it. */
+  #home > .he-footer {
+    flex-shrink: 0 !important;
+    margin-top: 20px !important;
+  }
+}
+
+/* ═══════════════════════════════════════════════════════════════════
+   HOME LEFT HERO PHOTO — scroll WITH the page (≥992px `from-lg`)
+   The compiled template renders it position:fixed (glued to the viewport),
+   so it stays pinned while the hero content scrolls past it. #home
+   (.page--current) is position:relative + overflow:auto — i.e. the scroll
+   container — so switching the photo to position:absolute anchors it to the
+   scrolling content instead of the viewport; its initial spot is unchanged
+   (top:40/left:40 resolve the same against #home's padding box) but it now
+   scrolls along. Left out of a media query on purpose: the photo is
+   display:none below 992px (`hidden from-lg:block`), so this only has a
+   visible effect on desktop where the fixed photo actually shows.
+   `> img` targets only this photo — the mobile avatar sits deeper inside
+   the content column, not as a direct child of the hero row.
+   ═══════════════════════════════════════════════════════════════════ */
+#home .flex.items-center.h-screen > img {
+  position: absolute !important;
+}
+
+/* ═══════════════════════════════════════════════════════════════════
    MOBILE OVERLAP / OVERFLOW FIXES (phones ≤767px)
    - Badge is position:fixed and covers the footer/content on small
      screens, so hide it on phones (the "open to work" signal still

@@ -15,7 +15,7 @@
     ],
     "experience": "6.5 years",
     "location": "Ho Chi Minh City",
-    "stack": ["C#", "ASP.NET", "React", "SQL", "PostgreSQL", "MongoDB", "Azure"],
+    "stack": ["C#", "ASP.NET", "React", "SQL", "PostgreSQL", "MongoDB", "Redis", "Azure", "Kubernetes"],
     "available": true,
     "codeCardFilename": "developer.cs",
     "photo": "assets/img/profile-phat-nguyen.jpg",
@@ -99,16 +99,18 @@
       "title": "iZOTA",
       "company": ".NET Developer",
       "projectName": "iZOTA super application",
-      "desc": "Developed super-app backend with C# .NET 8 & Ocelot API Gateway. Implemented microservices using gRPC, EF Core, UoW / Repository patterns. Database: PostgreSQL; architecture: NLayer with DI.",
+      "desc": "Developed super-app backend with C# .NET 8 & Ocelot API Gateway on a distributed microservices architecture. Implemented microservices using gRPC, EF Core, UoW / Repository patterns. Database: PostgreSQL; architecture: NLayer with DI. Used Redis for caching, Pub/Sub messaging and distributed lock to coordinate concurrent operations across services; containerized and deployed on Docker & Kubernetes.",
       "be": "C# .NET8, Microservice, gRPC, Ocelot, Rest API, EF Core, NLayer apply in Microservice, Repository, Unit of Work (UoW), Dependency Injection(DI),...",
       "fe": "None",
       "db": "PostgreSQL",
-      "clound": "",
+      "clound": "Redis (caching, Pub/Sub, distributed lock), Docker, Kubernetes",
       "color": "teal",
       "points": [
-        "Developed super-app backend with C# .NET 8 & Ocelot API Gateway",
+        "Developed super-app backend with C# .NET 8 & Ocelot API Gateway on a distributed microservices architecture",
         "Implemented microservices using gRPC, EF Core, UoW / Repository patterns",
-        "Database: PostgreSQL; architecture: NLayer with DI"
+        "Used Redis for caching, Pub/Sub messaging and distributed lock to coordinate concurrent operations across services",
+        "Optimized PostgreSQL: indexing, query tuning and transaction handling",
+        "Containerized and deployed microservices on Docker & Kubernetes"
       ]
     },
     {
@@ -153,16 +155,16 @@
       "title": "Global Vertical Innovations, LLC",
       "company": ".NET Developer",
       "projectName": "RIVIR web-based application",
-      "desc": "Joined to develop an E-Commerce system: analysis, design infrastructure, break tasks, estimate and implement integrations.",
+      "desc": "Joined to develop an E-Commerce / retail platform: analysis, infrastructure design, task breakdown, estimation and system integrations — covering catalog, order and payment flows.",
       "be": ".NET Core, EF Core, Hangfire, Serilog, RestSharp, Identity Server4, Elasticsearch, Logstash, Kibana, NLayer, Mediator, Factory, Dependency Injection (DI), Dapper, EF Core",
       "fe": "",
       "db": "MSSQL SERVER, MongoDB",
       "clound": "Google Cloud Platform",
       "color": "orange",
       "points": [
-        "Developed E-Commerce platform (RIVIR) from infra design to delivery",
-        "Stack: .NET Core, Identity Server 4, Elasticsearch/Kibana, Hangfire",
-        "Databases: MSSQL + MongoDB; Cloud: Google Cloud Platform"
+        "Developed E-Commerce / retail platform (RIVIR) end-to-end — from infra design to delivery",
+        "Centralized logging & search with the ELK stack (Elasticsearch, Logstash, Kibana)",
+        "Stack: .NET Core, Identity Server 4, Hangfire, Serilog; Databases: MSSQL + MongoDB; Cloud: GCP"
       ]
     },
     {
@@ -171,14 +173,14 @@
       "title": "FPT Software HCM",
       "company": ".NET Developer",
       "projectName": "M35 Web ERP",
-      "desc": "Programmed web applications for ERP project, wrote Web APIs, collaborated with UI designers, maintained and upgraded SQL procedures.",
+      "desc": "Programmed web applications for an ERP project — including inventory & order-processing modules — wrote Web APIs, collaborated with UI designers, maintained and upgraded SQL procedures.",
       "be": ".NET framework, MVC, 3-Tier, 3-Layer",
       "fe": "Angular, HTML, CSS",
       "db": "MSSQL SERVER, Oracle",
       "clound": "",
       "color": "red",
       "points": [
-        "Built ERP web modules with ASP.NET MVC, 3-Tier architecture",
+        "Built ERP web modules — including inventory & order processing — with ASP.NET MVC, 3-Tier architecture",
         "Wrote & optimised SQL stored procedures (MSSQL, Oracle)",
         "Frontend: Angular + HTML/CSS; collaborated with UI design team"
       ]
@@ -333,6 +335,9 @@
       "techs": [
         { "name": "Microservices",       "primary": true  },
         { "name": "Clean Architecture",  "primary": true  },
+        { "name": "Distributed Systems", "primary": false },
+        { "name": "SOLID",               "primary": false },
+        { "name": "Design Patterns",     "primary": false },
         { "name": "DDD",                 "primary": false },
         { "name": "CQRS",                "primary": false },
         { "name": "Event-Driven",        "primary": false },
@@ -344,12 +349,13 @@
       "color": "teal",
       "label": "DevOps · Cloud",
       "techs": [
-        { "name": "Docker",            "primary": true  },
-        { "name": "Azure",             "primary": true  },
-        { "name": "Azure Functions",   "primary": false },
-        { "name": "Azure Service Bus", "primary": false },
-        { "name": "CI/CD",             "primary": false },
-        { "name": "Redis",             "primary": false }
+        { "name": "Docker",                    "primary": true  },
+        { "name": "Kubernetes",                "primary": true  },
+        { "name": "Azure",                     "primary": true  },
+        { "name": "Azure Functions",           "primary": false },
+        { "name": "Azure Service Bus",         "primary": false },
+        { "name": "CI/CD",                     "primary": false },
+        { "name": "Redis (Cache/PubSub/Lock)", "primary": false }
       ]
     },
     {
@@ -370,13 +376,15 @@
 
   "cv": {
     "title": "Senior .NET Backend Developer",
-    "summary": "Senior .NET backend engineer with 6.5+ years of experience designing and shipping web systems, currently building banking microservices at VIB. Strong in system architecture (microservices, gRPC, event-driven messaging), complex business logic in the banking domain, cloud & DevOps on Azure with Docker, and building AI solutions — RAG chatbots, LLM/GenAI integrations and AI agent workflows. GitHub Copilot certified (GH-300).",
+    "summary": "Senior .NET backend engineer with 6.5+ years designing and shipping REST APIs, microservices and distributed systems in C#, ASP.NET Core and .NET (6/8). Strong in OOP, SOLID, Design Patterns and Clean Architecture (DDD, CQRS, NLayer, UoW / Repository), with hands-on depth in transaction management, concurrency control, caching strategy and error handling. Comfortable across PostgreSQL & SQL Server (schema design, indexing, query optimization), MongoDB, and Redis (caching, Pub/Sub, distributed lock); event-driven messaging with RabbitMQ & Azure Service Bus. Domain experience across banking (VIB), ERP (FPT) and e-commerce/retail (RIVIR), running on Docker, Kubernetes and Azure. GitHub Copilot certified (GH-300).",
     "highlights": [
-      "6.5+ years working experience — 5.5+ years hands-on .NET",
-      "Banking domain: microservices with RabbitMQ & Azure Service Bus at VIB",
-      "System architecture: Clean Architecture, DDD, CQRS, NLayer, UoW / Repository",
-      "DevOps & Cloud: Docker, Azure Functions, Azure Web Job, Redis, CI/CD",
-      "AI: RAG chatbot & LLM/GenAI integrations at VIB; author of AI skill/prompt/agent workflows for GitHub Copilot & Claude — GH-300 certified"
+      "6.5+ years .NET / C# — REST APIs, microservices & distributed systems on OOP, SOLID, Design Patterns & Clean Architecture (DDD, CQRS)",
+      "Backend depth: transaction management, concurrency control, caching strategy & robust error handling",
+      "Databases: PostgreSQL & SQL Server (schema design, indexing, query optimization), MongoDB",
+      "Redis: caching, Pub/Sub & distributed lock; event-driven messaging with RabbitMQ & Azure Service Bus",
+      "Domain: banking (VIB), ERP (FPT) and e-commerce/retail (RIVIR) — relevant to retail / POS, inventory & order systems",
+      "DevOps & Cloud: Docker, Kubernetes, Azure Functions, Azure Web Job, CI/CD",
+      "AI: RAG chatbot & LLM/GenAI integrations in production — GH-300 certified"
     ]
   }
 }
