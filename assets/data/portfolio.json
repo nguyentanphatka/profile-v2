@@ -82,15 +82,16 @@
       "be": "C# .NET6, RabbitMQ, LLM & RAG Chatbot, Microservice, Rest API, Dapper, 3rd-party API Integration",
       "fe": "None",
       "db": "PostgreSQL, SQL Server, Oracle",
-      "clound": "Azure Cloud, Redis caching",
+      "clound": "Azure Cloud, Redis caching, Kubernetes, Helm, Azure environments",
       "color": "blue",
       "points": [
         "Built microservices with RabbitMQ on Azure Service Bus",
         "Developed RAG chatbot & LLM/GenAI integrations for internal banking workflows",
         "Authored AI skills, prompts & agent workflows for GitHub Copilot and Claude (GH-300 certified)",
         "Integrated 3rd-party APIs into the Smartsales Application",
+        "Deployed & managed microservices on Kubernetes with Helm charts across Azure environments (dev/staging/prod)",
         "Backend stack: C# .NET 6, Dapper, PostgreSQL, SQL Server, Oracle",
-        "Cloud: Azure Cloud, Redis Caching"
+        "Cloud: Azure Cloud, Redis caching, Kubernetes + Helm"
       ]
     },
     {
@@ -119,16 +120,18 @@
       "title": "Freelancer",
       "company": ".NET Developer",
       "projectName": "Freelance .NET Web API",
-      "desc": "Freelance .NET Web API project: tailored solutions, estimate, break tasks and implement to customer requirements",
-      "be": "C# .NET8",
+      "desc": "Freelance .NET 8 Web API project: tailored solutions, estimation, task breakdown and implementation to customer requirements — built on Clean Architecture with CQRS & MediatR.",
+      "be": "C# .NET8, Entity Framework, Clean Architecture, CQRS, MediatR",
       "fe": "",
-      "db": "MSSQL SERVER",
-      "clound": "",
+      "db": "MSSQL Server, PostgreSQL, MongoDB",
+      "clound": "Docker, Docker Swarm, Cloudflare, Cloudflare R2",
       "color": "purple",
       "points": [
         "Delivered freelance .NET 8 Web API project end-to-end",
+        "Built with Clean Architecture, CQRS & MediatR; data access via Entity Framework",
+        "Databases: MSSQL Server, PostgreSQL & MongoDB",
         "Handled requirement analysis, task breakdown and estimation",
-        "Database: MSSQL Server"
+        "Deployed with Docker & Docker Swarm; served via Cloudflare with R2 object storage"
       ]
     },
     {
@@ -201,6 +204,13 @@
       "title": "FPT SOFTWARE ACADEMY",
       "unv": "Fresher .NET Degree",
       "desc": "C135: FPT Software Academy is the largest internal IT training institute of FPT Software in Vietnam. Proudly serving as a solid career launching pad for 3,000 to 6,000 IT professionals, the academy provides comprehensive training and development opportunities to support their career growth."
+    },
+    {
+      "id": 4,
+      "date": "2018",
+      "title": "PROFESSIONAL SCRUM MASTER I (PSM I)",
+      "unv": "Scrum.org Certified: Scrum Master",
+      "desc": "Professional Scrum Master I certification from Scrum.org — validates a solid understanding of the Scrum framework (roles, events, artifacts) and applying Agile/Scrum practices effectively in cross-functional teams."
     },
     {
       "id": 2,
